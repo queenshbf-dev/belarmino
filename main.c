@@ -12,4 +12,5 @@ int main (void)
     printf("My Favorite Number: %d\n", FavNum);
     printf("How much I like sleeping: %.1f\n", Yes);
     printf("My Blood Type is: %c", BloodType);
+    printf("Sample Changes");
 }
