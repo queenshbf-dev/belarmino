@@ -1,0 +1,15 @@
+/*BELARMINO, QUEEN SHEKINAH F. DIT 1-2
+Declaring Variables*/
+
+#include <stdio.h>
+int main (void)
+{
+
+    int FavNum = 8;
+    float Yes = 99.9;
+    char BloodType = 'O';
+
+    printf("My Favorite Number: %d\n", FavNum);
+    printf("How much I like sleeping: %.1f\n", Yes);
+    printf("My Blood Type is: %c", BloodType);
+}
